@@ -38,3 +38,9 @@ This is a Java library providing standard business master data objects, publishe
 ### Key Dependencies
 
 Built on the `com.helger.commons` library ecosystem (ph-commons, ph-xml, ph-datetime). Parent POM is `com.helger:parent-pom`. Tests use JUnit 4. Property based tests use `ph-unittest-property` (`PropertyChecker`, `Generators`) with a fixed seed - no jqwik or JUnit Platform.
+
+## Runtime Version
+
+The library version is available at runtime via `com.helger.masterdata.CMasterdataVersion.BUILD_VERSION` (and `BUILD_TIMESTAMP`), read via ph-commons `BuildVersionInfo` from `ph-masterdata/src/main/resources/ph-masterdata-version.properties`. That file is filtered by Maven (`${project.version}`, `${maven.build.timestamp}`); `ph-masterdata/pom.xml` filters all `*.properties` resources, so do not add `.properties` files there containing `${...}` or `@...@` that must stay literal.
+
+`ph-tenancy` does not depend on `ph-masterdata`, so it has its own `com.helger.tenancy.CTenancyVersion` (read from `ph-tenancy/src/main/resources/ph-tenancy-version.properties`, filtered the same way by `ph-tenancy/pom.xml`).

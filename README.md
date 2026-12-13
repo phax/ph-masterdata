@@ -86,6 +86,11 @@ Afterwards the dependencies can be declared without a version:
 
 # News and noteworthy
 
+v8.3.1 - work in progress
+* Requires at least ph-commons 12.9.2
+* Added the new class `CMasterdataVersion` in `ph-masterdata` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-masterdata-version.properties`
+* Added the new class `CTenancyVersion` in `ph-tenancy` with the constants `BUILD_VERSION` and `BUILD_TIMESTAMP`, read from the build-time generated `ph-tenancy-version.properties`
+
 v8.3.0 - 2026-11-23
 * Requires at least ph-commons 12.8.0
 * Added the new package `com.helger.masterdata.checkdigit` with reusable check digit algorithms based on the new interface `ICheckDigitAlgorithm`
